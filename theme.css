@@ -136,7 +136,6 @@ body.theme-dark {
   }
   .theme-dark :is(.markdown-rendered, .cm-content) a {
     text-underline-offset: .23em;
-    text-decoration-thickness: 1px;
   }
   .theme-dark :is(.markdown-rendered :not(pre) > code, .cm-s-obsidian span.cm-inline-code) {
     color: #a7dbff;
@@ -1041,7 +1040,7 @@ body.theme-dark {
     font-size: 14px;
   }
   @container (min-width: 360px) {
-    .theme-dark .mod-root [data-type=markdown] .metadata-container:has(.metadata-properties-heading):has(.metadata-property):not(.is-collapsed) .metadata-add-button {
+    .theme-dark .mod-root [data-type=markdown] .metadata-container:not(.is-collapsed) > .metadata-properties-heading ~ .metadata-properties:not(:empty) ~ .metadata-add-button {
       position: absolute;
       inset: 6px 14px auto auto;
     }
@@ -1060,9 +1059,6 @@ body.theme-dark {
   .theme-dark .mod-root [data-type=markdown] .markdown-rendered pre { padding: 18px 20px; }
   .theme-dark .mod-root [data-type=markdown] .markdown-rendered img { border-radius: 10px; }
   .theme-dark .mod-root [data-type=markdown] .markdown-rendered :is(td, th) { padding: 8px 13px; }
-  .theme-dark .mod-root [data-type=markdown] .markdown-rendered :is(a.internal-link, a.external-link) {
-    text-decoration-color: color-mix(in srgb, currentColor 50%, transparent);
-  }
   .theme-dark .mod-root [data-type=markdown] > .view-content { container: isle-note / inline-size; }
   @container isle-note (max-width: 600px) {
     .theme-dark .mod-root [data-type=markdown] :is(.markdown-preview-view, .markdown-source-view) .inline-title:not([data-level]) {

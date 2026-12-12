@@ -1,3 +1,9 @@
+# Lets Sail 1.0.1
+
+- Split the English and Traditional Chinese guides and include both in the full ZIP.
+- Use native link underlines and sibling selectors for the Add property button.
+- 保留繁中指南，改用原生連結底線，減少屬性區更新時的樣式運算。
+
 # Lets Sail 1.0.0
 
 Let's Write 製作的第一版 Obsidian 深色主題，以 MIT 授權釋出。
