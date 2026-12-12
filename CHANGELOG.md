@@ -1,4 +1,4 @@
-# Let's Sail 1.0.0
+# Lets Sail 1.0.0
 
 Let's Write 製作的第一版 Obsidian 深色主題，以 MIT 授權釋出。
 
