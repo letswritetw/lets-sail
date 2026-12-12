@@ -560,6 +560,196 @@ body.theme-dark {
     color: #d2e1f5;
     --f-default: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2373b8ff' stroke-width='1.8' stroke-linejoin='round'><path d='M2 6Q2 4 4 4H10L13 7H20Q22 7 22 9V18Q22 20 20 20H4Q2 20 2 18Z'/></svg>");
   }
+  /* Top-level badges. Named folders override the cycle. The companion
+     supplies separate properties for manual overrides. */
+  .theme-dark .nav-files-container {
+    --sail-grid-ink: #83bdff;
+    --sail-grid-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2383bdff' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M3 4h7v6H3zM14 4h7v6h-7zM3 14h7v6H3zM14 14h7v6h-7z'/></svg>");
+    --sail-sparkle-ink: #baafff;
+    --sail-sparkle-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23baafff' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M10 4Q11 12 18 13Q11 14 10 22Q9 14 2 13Q9 12 10 4ZM19 2v6m-3 -3h6'/></svg>");
+    --sail-message-ink: #77dedc;
+    --sail-message-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2377dedc' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M4 4h16q2 0 2 2v10q0 2 -2 2H9l-5 4v-4q-2 0 -2 -2V6q0 -2 2 -2ZM7 9h10M7 13h6'/></svg>");
+    --sail-calendar-ink: #ffc687;
+    --sail-calendar-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffc687' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M4 5h16q1 0 1 2v12q0 2 -2 2H5q-2 0 -2 -2V7q0 -2 1 -2ZM3 10h18M8 3v4m8 -4v4M8 15l3 3 5 -5'/></svg>");
+    --sail-dice-ink: #ff9eb1;
+    --sail-dice-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff9eb1' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M6 3h12q3 0 3 3v12q0 3 -3 3H6q-3 0 -3 -3V6q0 -3 3 -3ZM8 8h.6M15.4 8h.6M12 12h.5M8 16h.6M15.4 16h.6'/></svg>");
+    --sail-pin-ink: #6fdbbf;
+    --sail-pin-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236fdbbf' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M20 10Q20 15 12 22Q4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 0 -6 0a3 3 0 1 0 6 0'/></svg>");
+    --sail-code-ink: #75cfff;
+    --sail-code-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2375cfff' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M7 7l-5 5 5 5m10 -10 5 5 -5 5M14 4l-4 16'/></svg>");
+    --sail-people-ink: #a8b8ff;
+    --sail-people-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a8b8ff' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M2 20v-2q0 -4 7 -4t7 4v2M13 7a4 4 0 1 1 -8 0a4 4 0 1 1 8 0M17 4q5 3 0 6m1 4q4 1 4 5'/></svg>");
+    --sail-cap-ink: #f1b2db;
+    --sail-cap-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f1b2db' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M2 9l10 -5 10 5 -10 5ZM6 12v5q6 5 12 0v-5M22 9v7'/></svg>");
+    --sail-book-ink: #ffd187;
+    --sail-book-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffd187' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M12 6Q8 3 2 5v14q6 -2 10 1 4 -3 10 -1V5Q16 3 12 6ZM12 6v14'/></svg>");
+    --sail-person-ink: #80c6ff;
+    --sail-person-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2380c6ff' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M16 7a4 4 0 1 1 -8 0a4 4 0 1 1 8 0M4 21q0 -7 8 -7t8 7Z'/></svg>");
+    --sail-box-ink: #82ded3;
+    --sail-box-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2382ded3' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M12 2l9 5v10l-9 5 -9 -5V7ZM3 7l9 5 9 -5M12 12v10'/></svg>");
+    --sail-layers-ink: #c6a6ff;
+    --sail-layers-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c6a6ff' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M12 2l10 6 -10 5L2 8Zm-10 11 10 5 10 -5M2 17l10 5 10 -5'/></svg>");
+    --sail-clip-ink: #9fb6d1;
+    --sail-clip-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239fb6d1' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M20 12l-8 8a6 6 0 0 1 -8 -8l9 -9a4 4 0 0 1 6 6l-9 9a2 2 0 0 1 -3 -3l8 -8'/></svg>");
+    --sail-layout-ink: #95b6e9;
+    --sail-layout-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2395b6e9' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M4 3h16v18H4zM4 9h16M10 9v12'/></svg>");
+    --sail-pen-ink: #ffad9c;
+    --sail-pen-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffad9c' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M3 21l1 -5L17 3q1 -1 2 0l2 2q1 1 0 2L8 20ZM14 6l4 4'/></svg>");
+    --sail-case-ink: #88c7ff;
+    --sail-case-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2388c7ff' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M3 7h18v13H3zM9 7V4h6v3M3 12q9 3 18 0M12 12v3'/></svg>");
+    --sail-music-ink: #f7a6c6;
+    --sail-music-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f7a6c6' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M9 18V6l12 -3v12M9 18a3 3 0 1 1 -6 0a3 3 0 1 1 6 0M21 15a3 3 0 1 1 -6 0a3 3 0 1 1 6 0'/></svg>");
+    --sail-image-ink: #6fdbbf;
+    --sail-image-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236fdbbf' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M5 3h14q2 0 2 2v14q0 2 -2 2H5q-2 0 -2 -2V5q0 -2 2 -2ZM3 17l6 -6 4 4 3 -3 5 5M16 7h.5'/></svg>");
+    --sail-check-ink: #79ddb9;
+    --sail-check-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2379ddb9' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M21 11v7q0 3 -3 3H6q-3 0 -3 -3V6q0 -3 3 -3h9M8 11l4 4 10 -11'/></svg>");
+    --sail-star-ink: #ffd187;
+    --sail-star-art: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffd187' stroke-width='1.85' stroke-linejoin='round' stroke-linecap='round'><path d='M12 2l3 6.5 7 .9 -5.2 5 .9 7 -5.7 -3.2 -5.9 3.2 1 -7L2 9.4l7 -.9Z'/></svg>");
+  }
+  .theme-dark .nav-files-container :where(.nav-folder:nth-child(15n+1 of .nav-folder)) > .nav-folder-title[data-path]:not([data-path*="/"]) {
+    --sail-ink: var(--sail-grid-ink);
+    --sail-art: var(--sail-grid-art);
+  }
+  .theme-dark .nav-files-container :where(.nav-folder:nth-child(15n+2 of .nav-folder)) > .nav-folder-title[data-path]:not([data-path*="/"]) {
+    --sail-ink: var(--sail-sparkle-ink);
+    --sail-art: var(--sail-sparkle-art);
+  }
+  .theme-dark .nav-files-container :where(.nav-folder:nth-child(15n+3 of .nav-folder)) > .nav-folder-title[data-path]:not([data-path*="/"]) {
+    --sail-ink: var(--sail-message-ink);
+    --sail-art: var(--sail-message-art);
+  }
+  .theme-dark .nav-files-container :where(.nav-folder:nth-child(15n+4 of .nav-folder)) > .nav-folder-title[data-path]:not([data-path*="/"]) {
+    --sail-ink: var(--sail-calendar-ink);
+    --sail-art: var(--sail-calendar-art);
+  }
+  .theme-dark .nav-files-container :where(.nav-folder:nth-child(15n+5 of .nav-folder)) > .nav-folder-title[data-path]:not([data-path*="/"]) {
+    --sail-ink: var(--sail-dice-ink);
+    --sail-art: var(--sail-dice-art);
+  }
+  .theme-dark .nav-files-container :where(.nav-folder:nth-child(15n+6 of .nav-folder)) > .nav-folder-title[data-path]:not([data-path*="/"]) {
+    --sail-ink: var(--sail-pin-ink);
+    --sail-art: var(--sail-pin-art);
+  }
+  .theme-dark .nav-files-container :where(.nav-folder:nth-child(15n+7 of .nav-folder)) > .nav-folder-title[data-path]:not([data-path*="/"]) {
+    --sail-ink: var(--sail-code-ink);
+    --sail-art: var(--sail-code-art);
+  }
+  .theme-dark .nav-files-container :where(.nav-folder:nth-child(15n+8 of .nav-folder)) > .nav-folder-title[data-path]:not([data-path*="/"]) {
+    --sail-ink: var(--sail-people-ink);
+    --sail-art: var(--sail-people-art);
+  }
+  .theme-dark .nav-files-container :where(.nav-folder:nth-child(15n+9 of .nav-folder)) > .nav-folder-title[data-path]:not([data-path*="/"]) {
+    --sail-ink: var(--sail-cap-ink);
+    --sail-art: var(--sail-cap-art);
+  }
+  .theme-dark .nav-files-container :where(.nav-folder:nth-child(15n+10 of .nav-folder)) > .nav-folder-title[data-path]:not([data-path*="/"]) {
+    --sail-ink: var(--sail-book-ink);
+    --sail-art: var(--sail-book-art);
+  }
+  .theme-dark .nav-files-container :where(.nav-folder:nth-child(15n+11 of .nav-folder)) > .nav-folder-title[data-path]:not([data-path*="/"]) {
+    --sail-ink: var(--sail-person-ink);
+    --sail-art: var(--sail-person-art);
+  }
+  .theme-dark .nav-files-container :where(.nav-folder:nth-child(15n+12 of .nav-folder)) > .nav-folder-title[data-path]:not([data-path*="/"]) {
+    --sail-ink: var(--sail-box-ink);
+    --sail-art: var(--sail-box-art);
+  }
+  .theme-dark .nav-files-container :where(.nav-folder:nth-child(15n+13 of .nav-folder)) > .nav-folder-title[data-path]:not([data-path*="/"]) {
+    --sail-ink: var(--sail-layers-ink);
+    --sail-art: var(--sail-layers-art);
+  }
+  .theme-dark .nav-files-container :where(.nav-folder:nth-child(15n+14 of .nav-folder)) > .nav-folder-title[data-path]:not([data-path*="/"]) {
+    --sail-ink: var(--sail-clip-ink);
+    --sail-art: var(--sail-clip-art);
+  }
+  .theme-dark .nav-files-container :where(.nav-folder:nth-child(15n+15 of .nav-folder)) > .nav-folder-title[data-path]:not([data-path*="/"]) {
+    --sail-ink: var(--sail-layout-ink);
+    --sail-art: var(--sail-layout-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="工具"], [data-path*="套件"], [data-path="Tools" i], [data-path$=" Tools" i], [data-path="Plugins" i], [data-path$=" Plugins" i]) {
+    --sail-ink: var(--sail-grid-ink);
+    --sail-art: var(--sail-grid-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path="AI" i], [data-path$=" AI" i], [data-path*="靈感"], [data-path="Ideas" i], [data-path$=" Ideas" i]) {
+    --sail-ink: var(--sail-sparkle-ink);
+    --sail-art: var(--sail-sparkle-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path="Prompt" i], [data-path$=" Prompt" i], [data-path="Prompts" i], [data-path$=" Prompts" i], [data-path*="對話"]) {
+    --sail-ink: var(--sail-message-ink);
+    --sail-art: var(--sail-message-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="行事曆"], [data-path*="日曆"], [data-path*="日記"], [data-path*="活動"], [data-path="Calendar" i], [data-path$=" Calendar" i], [data-path="Daily" i], [data-path$=" Daily" i], [data-path="Journal" i], [data-path$=" Journal" i]) {
+    --sail-ink: var(--sail-calendar-ink);
+    --sail-art: var(--sail-calendar-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="桌遊"], [data-path*="遊戲"], [data-path="Games" i], [data-path$=" Games" i]) {
+    --sail-ink: var(--sail-dice-ink);
+    --sail-art: var(--sail-dice-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="旅行"], [data-path*="旅遊"], [data-path*="地點"], [data-path="Travel" i], [data-path$=" Travel" i], [data-path="Places" i], [data-path$=" Places" i]) {
+    --sail-ink: var(--sail-pin-ink);
+    --sail-art: var(--sail-pin-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="程式碼"], [data-path*="程式設計"], [data-path="Code" i], [data-path$=" Code" i], [data-path="Coding" i], [data-path$=" Coding" i]) {
+    --sail-ink: var(--sail-code-ink);
+    --sail-art: var(--sail-code-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="社群"], [data-path*="聚會"], [data-path*="團隊"], [data-path="People" i], [data-path$=" People" i], [data-path="Team" i], [data-path$=" Team" i]) {
+    --sail-ink: var(--sail-people-ink);
+    --sail-art: var(--sail-people-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="課程"], [data-path*="學習"], [data-path="Courses" i], [data-path$=" Courses" i], [data-path="Learning" i], [data-path$=" Learning" i]) {
+    --sail-ink: var(--sail-cap-ink);
+    --sail-art: var(--sail-cap-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="書籍"], [data-path*="閱讀"], [data-path*="圖書"], [data-path="Books" i], [data-path$=" Books" i], [data-path="Reading" i], [data-path$=" Reading" i]) {
+    --sail-ink: var(--sail-book-ink);
+    --sail-art: var(--sail-book-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="個人"], [data-path="Personal" i], [data-path$=" Personal" i]) {
+    --sail-ink: var(--sail-person-ink);
+    --sail-art: var(--sail-person-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="收件匣"], [data-path="Inbox" i], [data-path$=" Inbox" i]) {
+    --sail-ink: var(--sail-box-ink);
+    --sail-art: var(--sail-box-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="參考資料"], [data-path*="歸檔"], [data-path="Archive" i], [data-path$=" Archive" i], [data-path="Archives" i], [data-path$=" Archives" i], [data-path="Resources" i], [data-path$=" Resources" i]) {
+    --sail-ink: var(--sail-layers-ink);
+    --sail-art: var(--sail-layers-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="附件"], [data-path="Attachments" i], [data-path$=" Attachments" i], [data-path="Assets" i], [data-path$=" Assets" i]) {
+    --sail-ink: var(--sail-clip-ink);
+    --sail-art: var(--sail-clip-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="模版"], [data-path*="模板"], [data-path*="範本"], [data-path="Templates" i], [data-path$=" Templates" i], [data-path="Template" i], [data-path$=" Template" i]) {
+    --sail-ink: var(--sail-layout-ink);
+    --sail-art: var(--sail-layout-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="寫作"], [data-path="Writing" i], [data-path$=" Writing" i], [data-path="Drafts" i], [data-path$=" Drafts" i]) {
+    --sail-ink: var(--sail-pen-ink);
+    --sail-art: var(--sail-pen-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="工作"], [data-path*="專案"], [data-path="Work" i], [data-path$=" Work" i], [data-path="Projects" i], [data-path$=" Projects" i]) {
+    --sail-ink: var(--sail-case-ink);
+    --sail-art: var(--sail-case-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="音樂"], [data-path="Music" i], [data-path$=" Music" i]) {
+    --sail-ink: var(--sail-music-ink);
+    --sail-art: var(--sail-music-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="相簿"], [data-path*="攝影"], [data-path*="圖片"], [data-path="Images" i], [data-path$=" Images" i], [data-path="Photos" i], [data-path$=" Photos" i]) {
+    --sail-ink: var(--sail-image-ink);
+    --sail-art: var(--sail-image-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="任務"], [data-path*="待辦"], [data-path="Tasks" i], [data-path$=" Tasks" i], [data-path="Todo" i], [data-path$=" Todo" i]) {
+    --sail-ink: var(--sail-check-ink);
+    --sail-art: var(--sail-check-art);
+  }
+  .theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"]):is([data-path*="收藏"], [data-path="Favorites" i], [data-path$=" Favorites" i], [data-path="Bookmarks" i], [data-path$=" Bookmarks" i]) {
+    --sail-ink: var(--sail-star-ink);
+    --sail-art: var(--sail-star-art);
+  }
   .theme-dark .nav-folder-title[data-path]:not([data-path*="/"]) > .tree-item-icon {
     inset-inline-end: 7px;
     margin: 0;
@@ -572,8 +762,8 @@ body.theme-dark {
     margin-inline: -16px 10px;
     height: 26px;
     border-radius: 8px;
-    background: var(--f-symbol, var(--f-default)) center / 16px no-repeat
-                var(--isle-folder-bg, color-mix(in srgb, var(--f-color, #73b8ff) 13%, transparent));
+    background: var(--f-symbol, var(--sail-art, var(--f-default))) center / 16px no-repeat
+                var(--isle-folder-bg, color-mix(in srgb, var(--f-color, var(--sail-ink, #73b8ff)) 13%, transparent));
     pointer-events: none;
   }
   .theme-dark .nav-folder:not(.is-collapsed) > .nav-folder-title:not([data-path*="/"]) {

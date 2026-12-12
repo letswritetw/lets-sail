@@ -1,12 +1,12 @@
 # Let's Sail
 
-Let's Write 製作的 Obsidian 深色佈景主題。月光與海岸線映在筆記標題上，深藍色的閱讀區配上霧白內文。兩側面板用圖示區分功能，從筆記大綱切換到反向連結時，右上角的圖案也會跟著改變。
+Let's Write 製作的 Obsidian 深色佈景主題。月光與海岸線映在筆記標題上，深藍色的閱讀區配上霧白內文。左側資料夾會自動配上彩色圖示，從筆記大綱切換到反向連結時，右上角的圖案也會跟著改變。
 
 ![純主題的筆記與兩側面板，使用範例內容](images/theme-only.png)
 
 ## 安裝主題
 
-[下載完整包（主題與圖示外掛）](https://github.com/letswritetw/lets-sail/releases/download/1.2.0/Lets-Sail-1.2.0.zip) · [只下載主題](https://github.com/letswritetw/lets-sail/releases/download/1.2.0/Lets-Sail-Theme-1.2.0.zip) · [所有版本](https://github.com/letswritetw/lets-sail/releases)
+[下載完整包（主題與圖示外掛）](https://github.com/letswritetw/lets-sail/releases/download/1.3.0/Lets-Sail-1.3.0.zip) · [只下載主題](https://github.com/letswritetw/lets-sail/releases/download/1.3.0/Lets-Sail-Theme-1.3.0.zip) · [所有版本](https://github.com/letswritetw/lets-sail/releases)
 
 完整包請先解壓縮，再將 `themes/Let's Sail` 放入筆記庫的 `.obsidian/themes/`。圖示外掛可依下方說明另行安裝。
 
@@ -22,14 +22,18 @@ Let's Write 製作的 Obsidian 深色佈景主題。月光與海岸線映在筆�
 
 ![右側面板圖案與預設帆船](images/panels.png)
 
+## 左側資料夾
+
+套用深色主題就能看到彩色圖示。最上層資料夾會依名稱配對，例如「附件」用迴紋針、「範本」用版面、「程式碼」用程式碼符號。其餘資料夾依顯示順序輪替 15 組圖示和底色，排序或新增資料夾可能改變配對。子資料夾保留原本的樹狀縮排。
+
 ## 選用桌面外掛
 
-純主題會為最上層資料夾顯示藍色資料夾圖示。安裝 **Let's Sail Icons** 後，可針對各資料夾選擇圖示與顏色。完整套件含此外掛。只安裝社群目錄中的主題時，須另行安裝外掛才有選擇器。
+如需固定某個資料夾的外觀，安裝 **Let's Sail Icons** 後，可針對各資料夾選擇圖示與顏色。完整套件含此外掛。只安裝社群目錄中的主題時，須另行安裝外掛才有選擇器。
 
 1. 將完整套件的 `plugins/lets-sail-icons` 資料夾放入 `.obsidian/plugins/`。
 2. 重新載入第三方外掛程式清單，啟用 **Let's Sail Icons**。
 3. 在左側最上層資料夾按右鍵，選「選擇圖示與底色」。挑選圖示和顏色，按「儲存」。如要指定獨立的背景顏色，先關閉「自動底色」。
-4. 也可以在「設定 → Let's Sail Icons」逐一調整。「還原預設」會清除該資料夾的自訂值，回到藍色資料夾圖示。
+4. 也可以在「設定 → Let's Sail Icons」逐一調整。「還原預設」會清除該資料夾的自訂值，恢復主題的自動圖示與底色。
 
 ![搭配圖示外掛的範例，資料夾與筆記皆為示範內容](images/preview.png)
 
@@ -39,7 +43,7 @@ Let's Write 製作的 Obsidian 深色佈景主題。月光與海岸線映在筆�
 
 ## English
 
-Let's Sail is a dark, desktop-oriented theme for Obsidian. Its moonlit covers, 14px minimum note text and illustrated sidebar headings work offline. Panel captions are in Traditional Chinese. Install the two release files in `.obsidian/themes/Let's Sail/`, enable dark mode and select the theme. The optional desktop companion, Let's Sail Icons, adds custom badges to top-level folders. Preview images use sample content.
+Let's Sail is a dark, desktop-oriented theme for Obsidian. Its moonlit covers, 14px minimum note text and illustrated sidebar headings work offline. Panel captions are in Traditional Chinese. Install the two release files in `.obsidian/themes/Let's Sail/`, enable dark mode and select the theme. Top-level folders get colored icons automatically. Common names have fixed icons, while other folders cycle through 15 badges in display order. The optional desktop companion, Let's Sail Icons, adds custom badges to top-level folders. Preview images use sample content.
 
 ## 授權
 
