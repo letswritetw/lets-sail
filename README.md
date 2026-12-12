@@ -4,12 +4,30 @@ Lets Sail is a dark blue theme for Obsidian by Let's Write. A moonlit coastline 
 
 [繁體中文說明](./README.zh-TW.md) · [Obsidian Community](https://community.obsidian.md/themes/lets-sail)
 
-## Install in Obsidian
+## How do I install it?
+
+You can install Lets Sail in three steps, right inside Obsidian.
 
 1. Open **Settings → Appearance → Themes → Manage**.
-2. Search for **Lets Sail**, select it and click **Install and use**.
+2. Search for **Lets Sail**.
+3. Select the theme and click **Install and use**.
 
-Use dark mode to see the theme. The moonlit cover, automatic folder icons and sidebar illustrations are included. No plugin or ZIP download is needed.
+Switch to dark mode to see your new theme.
+
+## Do I need any plugins?
+
+**No.** The theme includes all of these features.
+
+- 🌙 Moonlit covers for your notes
+- 🎨 Automatically colored folder icons
+- ⛵ 23 illustrations for the right sidebar
+- 📖 A dark background for comfortable reading
+
+## Want to choose your own folder icons?
+
+The optional **Let's Sail Icons** desktop plugin lets you pick an icon and colors for each top-level folder. If you like the automatic choices, you're all set.
+
+[Download the full theme package with the icon plugin](https://github.com/letswritetw/lets-sail/releases/download/1.0.1/Lets-Sail-1.0.1.zip)
 
 ![Lets Sail in dark mode with sample notes and automatic icons](images/theme-only.png)
 
@@ -24,15 +42,17 @@ All artwork is embedded in the stylesheet and works offline. No plugin is requir
 
 ![Sidebar illustrations and default sailboat](images/panels.png)
 
-## Optional downloads
+## Advanced setup
 
-[Theme ZIP](https://github.com/letswritetw/lets-sail/releases/download/1.0.1/Lets-Sail-Theme-1.0.1.zip) · [Full ZIP with optional desktop plugin](https://github.com/letswritetw/lets-sail/releases/download/1.0.1/Lets-Sail-1.0.1.zip)
+### Manual theme installation
 
-**Custom folder icons.** To choose your own folder icons and colors, copy `plugins/lets-sail-icons` from the full ZIP into `.obsidian/plugins/` and enable **Let's Sail Icons** in Community plugins. Right-click a top-level folder to customize it. Resetting a folder restores its automatic icon. Preserve the plugin's `data.json` when updating.
+If the theme is missing from search, [download the theme ZIP](https://github.com/letswritetw/lets-sail/releases/download/1.0.1/Lets-Sail-Theme-1.0.1.zip). Extract it and copy the `Lets Sail` folder into `.obsidian/themes/`. Reopen your vault and select Lets Sail in Appearance.
 
-**Manual installation.** If the theme is missing from search, extract the theme ZIP and copy the `Lets Sail` folder into `.obsidian/themes/`. Reopen the vault and select Lets Sail in Appearance.
+### Installing the desktop icon plugin
 
-## Updates and removal
+Extract the full ZIP and copy `plugins/lets-sail-icons` into `.obsidian/plugins/`. Enable **Let's Sail Icons** in Community plugins. Right-click a top-level folder to customize it. Resetting a folder restores its automatic icon. Preserve the plugin's `data.json` when updating.
+
+### Updates and removal
 
 Use Check for updates under Settings → Appearance to update an installed community theme. For a manual update, replace only the theme's `manifest.json` and `theme.css`. To remove the theme, switch to the default theme first. The optional plugin can be disabled independently.
 
