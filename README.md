@@ -25,9 +25,11 @@ Switch to dark mode to see your new theme.
 
 ## Want to choose your own folder icons?
 
-The optional **Let's Sail Icons** desktop plugin lets you pick an icon and colors for each top-level folder. If you like the automatic choices, you're all set.
+The optional **Lets Sail Icons** desktop plugin lets you pick an icon and colors for each top-level folder. If you like the automatic choices, you're all set.
 
-[Download the full theme package with the icon plugin](https://github.com/letswritetw/lets-sail/releases/download/1.0.1/Lets-Sail-1.0.1.zip)
+[Install Lets Sail Icons](https://community.obsidian.md/plugins/lets-sail-icons) → **Add to Obsidian** → **Install** → **Enable**.
+
+Right-click a top-level folder and choose **Choose icon and background**. The plugin also works with other themes.
 
 ![Lets Sail in dark mode with sample notes and automatic icons](images/theme-only.png)
 
@@ -50,7 +52,7 @@ If the theme is missing from search, [download the theme ZIP](https://github.com
 
 ### Installing the desktop icon plugin
 
-Extract the full ZIP and copy `plugins/lets-sail-icons` into `.obsidian/plugins/`. Enable **Let's Sail Icons** in Community plugins. Right-click a top-level folder to customize it. Resetting a folder restores its automatic icon. Preserve the plugin's `data.json` when updating.
+Download `main.js`, `manifest.json` and `styles.css` from the [latest plugin release](https://github.com/letswritetw/lets-sail-icons/releases/latest) into `.obsidian/plugins/lets-sail-icons/`. Enable **Lets Sail Icons** in Community plugins. Right-click a top-level folder to customize it. Resetting a folder restores its automatic icon. Preserve the plugin's `data.json` when updating.
 
 ### Updates and removal
 

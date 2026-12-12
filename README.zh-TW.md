@@ -25,11 +25,11 @@ Let's Write 製作的 Obsidian 深色佈景主題。月光與海岸線映在筆�
 
 ## 想自己選擇資料夾圖示？
 
-如果你想像更換手機桌布一樣，為每個資料夾挑選喜歡的圖示和顏色，可以另外安裝 **Let's Sail Icons** 外掛。
+想自己搭配圖示和底色，可以在桌面版安裝免費的 **Lets Sail Icons**。喜歡自動配色的話，直接使用主題就好。
 
-喜歡主題原本的搭配，直接使用就好。
+[安裝 Lets Sail Icons](https://community.obsidian.md/plugins/lets-sail-icons) → 點「Add to Obsidian」→「安裝」→「啟用」。
 
-[下載圖示外掛與完整主題包](https://github.com/letswritetw/lets-sail/releases/download/1.0.1/Lets-Sail-1.0.1.zip)
+在最上層資料夾按右鍵，選「選擇圖示與底色」，就能自訂外觀。使用其他佈景主題也可以。
 
 ![純主題預覽](images/theme-only.png)
 
@@ -51,12 +51,9 @@ Let's Write 製作的 Obsidian 深色佈景主題。月光與海岸線映在筆�
 
 若搜尋不到主題，可[下載純主題 ZIP](https://github.com/letswritetw/lets-sail/releases/download/1.0.1/Lets-Sail-Theme-1.0.1.zip)，解壓縮後將 `Lets Sail` 資料夾放入筆記庫的 `.obsidian/themes/`。重新開啟筆記庫，在「外觀」選用主題。
 
-### 安裝圖示外掛（桌面版）
+### 手動安裝圖示外掛（桌面版）
 
-1. 解壓縮完整主題包，將裡面的 `plugins/lets-sail-icons` 資料夾放入 `.obsidian/plugins/`。
-2. 重新載入第三方外掛程式清單，啟用 **Let's Sail Icons**。
-3. 在左側最上層資料夾按右鍵，選「選擇圖示與底色」。挑選圖示和顏色，按「儲存」。如要指定獨立的背景顏色，先關閉「自動底色」。
-4. 也可以在「設定 → Let's Sail Icons」逐一調整。「還原預設」會清除該資料夾的自訂值，恢復主題的自動圖示與底色。
+若目錄尚未顯示外掛，可到[外掛下載頁](https://github.com/letswritetw/lets-sail-icons/releases/latest)，把 `main.js`、`manifest.json` 和 `styles.css` 放入 `.obsidian/plugins/lets-sail-icons/`，重新載入第三方外掛程式清單並啟用 **Lets Sail Icons**。從舊版更新請保留 `data.json`。
 
 ![搭配圖示外掛的範例，資料夾與筆記皆為示範內容](images/preview.png)
 
