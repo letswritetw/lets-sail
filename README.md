@@ -6,7 +6,7 @@ Let's Write 製作的 Obsidian 深色佈景主題。月光與海岸線映在筆�
 
 ## 安裝主題
 
-[下載完整包（主題與圖示外掛）](https://github.com/letswritetw/lets-sail/releases/download/1.3.0/Lets-Sail-1.3.0.zip) · [只下載主題](https://github.com/letswritetw/lets-sail/releases/download/1.3.0/Lets-Sail-Theme-1.3.0.zip) · [所有版本](https://github.com/letswritetw/lets-sail/releases)
+[下載完整包（主題與圖示外掛）](https://github.com/letswritetw/lets-sail/releases/download/1.0.0/Lets-Sail-1.0.0.zip) · [只下載主題](https://github.com/letswritetw/lets-sail/releases/download/1.0.0/Lets-Sail-Theme-1.0.0.zip) · [所有版本](https://github.com/letswritetw/lets-sail/releases)
 
 完整包請先解壓縮，再將 `themes/Let's Sail` 放入筆記庫的 `.obsidian/themes/`。圖示外掛可依下方說明另行安裝。
 
