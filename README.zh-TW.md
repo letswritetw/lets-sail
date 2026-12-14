@@ -25,6 +25,10 @@ Let's Write 製作的 Obsidian 佈景主題。同一片海岸，明亮模式看�
 - ⛵ 23 款右側面板專屬插圖
 - 📖 明亮模式採用白底深藍字，暗黑模式保留深藍底與霧白字
 
+![純主題與自動搭配的資料夾圖示（明亮）](images/theme-only-light.png)
+
+![純主題與自動搭配的資料夾圖示（暗黑）](images/theme-only.png)
+
 ## 想自己選擇資料夾圖示？
 
 想自己搭配圖示和底色，可以在桌面版安裝免費的 **Lets Sail Icons**。喜歡自動配色的話，直接使用主題就好。
@@ -33,7 +37,9 @@ Let's Write 製作的 Obsidian 佈景主題。同一片海岸，明亮模式看�
 
 在最上層資料夾按右鍵，選「選擇圖示與底色」，就能自訂外觀。使用其他佈景主題也可以。
 
-![純主題預覽](images/theme-only.png)
+![搭配 Lets Sail Icons 自訂資料夾配色（明亮）](images/preview-light.png)
+
+![搭配 Lets Sail Icons 自訂資料夾配色（暗黑）](images/preview.png)
 
 主題支援 Obsidian 1.6.0 以上，主要為桌面版設計。圖案全部內嵌，不需要連網或安裝外掛。若看不到海景封面，請啟用筆記內的行內標題。置於側欄的功能標題使用繁體中文。
 
@@ -41,7 +47,9 @@ Let's Write 製作的 Obsidian 佈景主題。同一片海岸，明亮模式看�
 
 23 款專屬圖案涵蓋連結、標籤、屬性、大綱、搜尋、書籤、關聯圖、Git 和其他檢視。未配對的檢視會顯示「工具面板」與帆船。圖示會依已開啟的檢視自動切換，主題不會新增 Git 或行事曆功能。
 
-![右側面板圖案與預設帆船](images/panels.png)
+![右側面板的 23 款插圖與預設帆船（明亮）](images/panels-light.png)
+
+![右側面板的 23 款插圖與預設帆船（暗黑）](images/panels.png)
 
 ## 左側資料夾
 
@@ -56,8 +64,6 @@ Let's Write 製作的 Obsidian 佈景主題。同一片海岸，明亮模式看�
 ### 手動安裝圖示外掛（桌面版）
 
 若目錄尚未顯示外掛，可到[外掛下載頁](https://github.com/letswritetw/lets-sail-icons/releases/latest)，把 `main.js`、`manifest.json` 和 `styles.css` 放入 `.obsidian/plugins/lets-sail-icons/`，重新載入第三方外掛程式清單並啟用 **Lets Sail Icons**。從舊版更新請保留 `data.json`。
-
-![搭配圖示外掛的範例，資料夾與筆記皆為示範內容](images/preview.png)
 
 ### 更新與移除
 

@@ -25,6 +25,10 @@ Under **Settings → Appearance → Base color scheme**, choose **Light**, **Dar
 - ⛵ 23 illustrations for the right sidebar
 - 📖 A white reading area with navy text in light mode and a deep blue background in dark mode
 
+![Lets Sail with automatic folder icons in light mode](images/theme-only-light.png)
+
+![Lets Sail with automatic folder icons in dark mode](images/theme-only.png)
+
 ## Want to choose your own folder icons?
 
 The optional **Lets Sail Icons** desktop plugin lets you pick an icon and colors for each top-level folder. If you like the automatic choices, you're all set.
@@ -33,7 +37,9 @@ The optional **Lets Sail Icons** desktop plugin lets you pick an icon and colors
 
 Right-click a top-level folder and choose **Choose icon and background**. The plugin also works with other themes.
 
-![Lets Sail in dark mode with sample notes and automatic icons](images/theme-only.png)
+![Custom folder colors with Lets Sail Icons in light mode](images/preview-light.png)
+
+![Custom folder colors with Lets Sail Icons in dark mode](images/preview.png)
 
 Designed for desktop with Obsidian 1.6.0 or later. Keep inline titles enabled to see the cover. Note text has a minimum size of 14px. We recommend 16px for reading. Sidebar captions are in Traditional Chinese.
 
@@ -44,7 +50,9 @@ All artwork is embedded in the stylesheet and works offline. No plugin is requir
 - Common top-level folder names such as Attachments and Templates have dedicated icons. Other folders cycle through 15 designs in display order, so sorting them can change their icons.
 - The right sidebar includes 23 illustrations and a sailboat for other views. Each illustration appears when you open the corresponding view.
 
-![Sidebar illustrations and default sailboat](images/panels.png)
+![Sidebar illustrations and default sailboat in light mode](images/panels-light.png)
+
+![Sidebar illustrations and default sailboat in dark mode](images/panels.png)
 
 ## Advanced setup
 
