@@ -1,8 +1,10 @@
 # Lets Sail
 
-Lets Sail is a dark blue theme for Obsidian by Let's Write. A moonlit coastline frames each note title. Colored folder icons help you find your way around the file explorer, and the illustration above the right sidebar changes as you switch between the outline, backlinks, tags and other views.
+Lets Sail is an Obsidian theme by Let's Write. Watch the sun rise over the coast in light mode or see the same islands by moonlight in dark mode. Colored folder icons help you find your way around the file explorer, and the illustration above the right sidebar changes as you switch between the outline, backlinks, tags and other views.
 
 [繁體中文說明](./README.zh-TW.md) · [Obsidian Community](https://community.obsidian.md/themes/lets-sail)
+
+![The same note in light mode on the left and dark mode on the right](./screenshot.png)
 
 ## How do I install it?
 
@@ -12,16 +14,16 @@ You can install Lets Sail in three steps, right inside Obsidian.
 2. Search for **Lets Sail**.
 3. Select the theme and click **Install and use**.
 
-Switch to dark mode to see your new theme.
+Under **Settings → Appearance → Base color scheme**, choose **Light**, **Dark** or **Adapt to system**. Already using Lets Sail? Check for updates under **Settings → Appearance**.
 
 ## Do I need any plugins?
 
 **No.** The theme includes all of these features.
 
-- 🌙 Moonlit covers for your notes
+- 🌅 Sunrise and moonlight covers for notes and new tabs
 - 🎨 Automatically colored folder icons
 - ⛵ 23 illustrations for the right sidebar
-- 📖 A dark background for comfortable reading
+- 📖 A white reading area with navy text in light mode and a deep blue background in dark mode
 
 ## Want to choose your own folder icons?
 
@@ -33,7 +35,7 @@ Right-click a top-level folder and choose **Choose icon and background**. The pl
 
 ![Lets Sail in dark mode with sample notes and automatic icons](images/theme-only.png)
 
-Designed for desktop with Obsidian 1.6.0 or later. Keep inline titles enabled to see the moonlit cover. Note text has a minimum size of 14px. We recommend 16px for reading. Sidebar captions are in Traditional Chinese. Light mode keeps the default appearance.
+Designed for desktop with Obsidian 1.6.0 or later. Keep inline titles enabled to see the cover. Note text has a minimum size of 14px. We recommend 16px for reading. Sidebar captions are in Traditional Chinese.
 
 ## Sidebar illustrations
 
@@ -48,7 +50,7 @@ All artwork is embedded in the stylesheet and works offline. No plugin is requir
 
 ### Manual theme installation
 
-If the theme is missing from search, [download the theme ZIP](https://github.com/letswritetw/lets-sail/releases/download/1.0.1/Lets-Sail-Theme-1.0.1.zip). Extract it and copy the `Lets Sail` folder into `.obsidian/themes/`. Reopen your vault and select Lets Sail in Appearance.
+If the theme is missing from search, [download the theme ZIP](https://github.com/letswritetw/lets-sail/releases/download/1.1.0/Lets-Sail-Theme-1.1.0.zip). Extract it and copy the `Lets Sail` folder into `.obsidian/themes/`. Reopen your vault and select Lets Sail in Appearance.
 
 ### Installing the desktop icon plugin
 
