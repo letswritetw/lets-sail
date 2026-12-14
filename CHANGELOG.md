@@ -2,8 +2,9 @@
 
 - Choose Light, Dark or Adapt to system under Settings → Appearance → Base color scheme. Light mode brings a sunrise to note titles and new tabs. Dark mode keeps the moonlit coast.
 - The new preview shows both modes side by side. The full ZIP includes the optional Lets Sail Icons 1.0.2 desktop plugin.
+- Removed legacy dashboard styles from the theme CSS and both downloads.
 - 在「設定 → 外觀 → 基本佈景主題」選擇「明亮」、「暗黑」或「與系統相同」。亮色版的筆記封面與新分頁可看到日出、飛鳥和海面倒影，暗色版保留原本的月夜海景。
-- 新縮圖左半是亮色，右半是暗色。完整版 ZIP 附上選用的桌面外掛 Lets Sail Icons 1.0.2。
+- 新縮圖左半是亮色，右半是暗色。完整版 ZIP 附上選用的桌面外掛 Lets Sail Icons 1.0.2。主題樣式與兩種 ZIP 均已移除舊儀表板樣式。
 
 # Lets Sail 1.0.1
 
