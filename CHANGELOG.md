@@ -1,3 +1,17 @@
+# Lets Sail 1.1.1
+
+## 繁體中文
+
+- `theme.css` 從 103,940 bytes 縮減至 79,470 bytes，減少 23.54%。
+- 亮暗模式共用資料夾圖示和側欄插圖的 SVG 路徑，切換時保留各自的配色。移除被覆寫的陰影樣式，精簡 CSS 排版。
+- 在 macOS 的 Obsidian 1.15.1 比對 16 組畫面，涵蓋閱讀、編輯、新分頁、窄視窗、自訂資料夾圖示及側欄面板。測試畫面均與 1.1.0 逐像素一致。
+
+## English
+
+- Reduced `theme.css` from 103,940 to 79,470 bytes, a 23.54% reduction.
+- Light and dark modes now share SVG paths for folder icons and sidebar illustrations while keeping their own colors. Removed overridden shadows and compacted the CSS.
+- All 16 screenshot comparisons matched 1.1.0 pixel for pixel in Obsidian 1.15.1 on macOS. Tests covered reading, editing, new tabs, narrow windows, custom folder icons and sidebar panels.
+
 # Lets Sail 1.1.0
 
 - Choose Light, Dark or Adapt to system under Settings → Appearance → Base color scheme. Light mode brings a sunrise to note titles and new tabs. Dark mode keeps the moonlit coast.

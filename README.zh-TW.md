@@ -59,7 +59,7 @@ Let's Write 製作的 Obsidian 佈景主題。同一片海岸，明亮模式看�
 
 ### 手動安裝主題
 
-若搜尋不到主題，可[下載純主題 ZIP](https://github.com/letswritetw/lets-sail/releases/download/1.1.0/Lets-Sail-Theme-1.1.0.zip)，解壓縮後將 `Lets Sail` 資料夾放入筆記庫的 `.obsidian/themes/`。重新開啟筆記庫，在「外觀」選用主題。
+若搜尋不到主題，可[下載純主題 ZIP](https://github.com/letswritetw/lets-sail/releases/download/1.1.1/Lets-Sail-Theme-1.1.1.zip)，解壓縮後將 `Lets Sail` 資料夾放入筆記庫的 `.obsidian/themes/`。重新開啟筆記庫，在「外觀」選用主題。
 
 ### 手動安裝圖示外掛（桌面版）
 
