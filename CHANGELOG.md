@@ -1,3 +1,15 @@
+# Lets Sail 1.1.2
+
+## 繁體中文
+
+- 亮色模式的自訂資料夾圖示改用 CSS 變數的備用值，移除觸發 Obsidian 相容性警告的 `@container style(--lsi-color)`。保留原有的圖示配色與背景對比，無須調整 Lets Sail Icons 設定。
+- 在 macOS 的 Obsidian 1.15.1 比對亮暗模式 16 組畫面，與 1.1.1 逐像素一致。
+
+## English
+
+- Replaced the `@container style(--lsi-color)` query that triggered Obsidian’s compatibility warning with a CSS variable fallback. Custom folder icons retain their colors and background contrast in light mode. No changes to Lets Sail Icons settings are needed.
+- All 16 light and dark screenshot comparisons matched 1.1.1 pixel for pixel in Obsidian 1.15.1 on macOS.
+
 # Lets Sail 1.1.1
 
 ## 繁體中文

@@ -58,7 +58,7 @@ All artwork is embedded in the stylesheet and works offline. No plugin is requir
 
 ### Manual theme installation
 
-If the theme is missing from search, [download the theme ZIP](https://github.com/letswritetw/lets-sail/releases/download/1.1.1/Lets-Sail-Theme-1.1.1.zip). Extract it and copy the `Lets Sail` folder into `.obsidian/themes/`. Reopen your vault and select Lets Sail in Appearance.
+If the theme is missing from search, [download the theme ZIP](https://github.com/letswritetw/lets-sail/releases/download/1.1.2/Lets-Sail-Theme-1.1.2.zip). Extract it and copy the `Lets Sail` folder into `.obsidian/themes/`. Reopen your vault and select Lets Sail in Appearance.
 
 ### Installing the desktop icon plugin
 
